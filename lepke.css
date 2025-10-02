@@ -1,0 +1,46 @@
+*{
+    color: white;
+}
+
+
+body{
+    background-image: url(kepek/hatterem1.jpg);
+}
+
+#fotartalom{
+    background-color: #2f4f4e;
+    width: 600px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+}
+
+p{
+    text-align: justify;
+}
+
+
+#bal img{
+    float: left;
+}
+
+.jobb img{
+    float: right;
+}
+
+#bal, .jobb, h3{
+    clear: both;
+}
+
+#bal, .jobb{
+   border-bottom: gray 2px dotted;
+    
+}
+
+img{
+    border: white 2px solid;
+    padding: 2px;
+    margin: 5px;
+}
+
